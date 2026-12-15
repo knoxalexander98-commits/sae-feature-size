@@ -1,0 +1,789 @@
+{
+  "started_utc": "2026-11-06T14:12:28.732046+00:00",
+  "device": "cpu",
+  "threads": 3,
+  "cells": {
+    "L12": {
+      "n_included": 99,
+      "n_sampled": 128,
+      "doses": {
+        "0.05": {
+          "geometry_vs_encoder": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.2819069624713503,
+            "ratio": 0.7543438635572143,
+            "ratio_ci": [
+              0.6070290455209257,
+              0.9779171317607581
+            ],
+            "fraction_lower": 0.7777777777777778
+          },
+          "geometry_vs_random": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.001171883404849074,
+            "ratio": 0.9988288029823601,
+            "ratio_ci": [
+              0.7103977162317748,
+              0.9994159333835938
+            ],
+            "fraction_lower": 0.696969696969697
+          },
+          "decoder_vs_encoder": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.00024836572474836225,
+            "ratio": 0.999751665115465,
+            "ratio_ci": [
+              0.8836890250408099,
+              1.0104563883121482
+            ],
+            "fraction_lower": 0.5555555555555556
+          },
+          "median_energy": {
+            "decoder": 60.60689918357261,
+            "encoder": 61.187459184902096,
+            "geometry": 47.92404377694345,
+            "random": 50.41695989561043
+          },
+          "median_gate_changes": {
+            "decoder": 0.09375,
+            "encoder": 0.09375,
+            "geometry": 0.0625,
+            "random": 0.09375
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.2237160477492657,
+            "encoder": 1.0,
+            "geometry": 1.0333471502964133,
+            "random": 1.0077144701280367
+          },
+          "tight": {
+            "encoder_energy_partial": -0.03543026546933391,
+            "geometry_gain_partial": -0.013539789737625308,
+            "encoder_energy_partial_plus_other": -0.013697395078089276,
+            "geometry_gain_partial_plus_other": -0.007379273730333459,
+            "encoder_input_norm_rho": 0.5958688930117502,
+            "geometry_norm_overhead_partial": 0.2648433967988231
+          },
+          "size": {
+            "encoder_energy_partial": -0.17844446314597096,
+            "geometry_gain_partial": -0.050374645109276,
+            "encoder_energy_partial_plus_other": -0.17552048259161648,
+            "geometry_gain_partial_plus_other": -0.04908193253463276,
+            "encoder_input_norm_rho": 0.9464687693259121,
+            "geometry_norm_overhead_partial": 0.4081046327765725
+          }
+        },
+        "0.1": {
+          "geometry_vs_encoder": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.2862617334059151,
+            "ratio": 0.751066011153821,
+            "ratio_ci": [
+              0.6566675723480969,
+              0.8177841809583747
+            ],
+            "fraction_lower": 0.7878787878787878
+          },
+          "geometry_vs_random": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.22318784335851702,
+            "ratio": 0.7999645671492567,
+            "ratio_ci": [
+              0.7077320872420263,
+              0.872478531112506
+            ],
+            "fraction_lower": 0.7272727272727273
+          },
+          "decoder_vs_encoder": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.006455182616228,
+            "ratio": 0.9935656073167515,
+            "ratio_ci": [
+              0.8023702546377998,
+              1.0088288478223228
+            ],
+            "fraction_lower": 0.5555555555555556
+          },
+          "median_energy": {
+            "decoder": 30.756920176816916,
+            "encoder": 36.80813996532554,
+            "geometry": 25.398338921965887,
+            "random": 33.23502857113694
+          },
+          "median_gate_changes": {
+            "decoder": 0.1875,
+            "encoder": 0.20689655172413793,
+            "geometry": 0.15625,
+            "random": 0.17391304347826086
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.2237160477492657,
+            "encoder": 1.0,
+            "geometry": 1.0333471502964133,
+            "random": 1.0077144701280367
+          },
+          "tight": {
+            "encoder_energy_partial": -0.03504413961952635,
+            "geometry_gain_partial": -0.2764344808021619,
+            "encoder_energy_partial_plus_other": -0.017246035845373098,
+            "geometry_gain_partial_plus_other": -0.27853213100645907,
+            "encoder_input_norm_rho": 0.5958688930117502,
+            "geometry_norm_overhead_partial": 0.2648433967988231,
+            "encoder_energy_bootstrap": {
+              "rho": -0.03504413961952635,
+              "ci": [
+                -0.23242957508826004,
+                0.13589900877513708
+              ],
+              "n": 99
+            },
+            "geometry_gain_bootstrap": {
+              "rho": -0.2764344808021619,
+              "ci": [
+                -0.45681946465084533,
+                -0.06462553308683806
+              ],
+              "n": 99
+            }
+          },
+          "size": {
+            "encoder_energy_partial": -0.14656052333903477,
+            "geometry_gain_partial": -0.00030886839918844024,
+            "encoder_energy_partial_plus_other": -0.14341614956864537,
+            "geometry_gain_partial_plus_other": 0.03550407325990779,
+            "encoder_input_norm_rho": 0.9464687693259121,
+            "geometry_norm_overhead_partial": 0.4081046327765725,
+            "encoder_energy_bootstrap": {
+              "rho": -0.14656052333903477,
+              "ci": [
+                -0.3633119814637433,
+                0.053369518074169675
+              ],
+              "n": 99
+            },
+            "geometry_gain_bootstrap": {
+              "rho": -0.00030886839918844024,
+              "ci": [
+                -0.19297096685635765,
+                0.20021847639126045
+              ],
+              "n": 99
+            }
+          },
+          "geometry_energy_half_rho": 0.367408781694496
+        },
+        "0.2": {
+          "geometry_vs_encoder": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.2660909919475541,
+            "ratio": 0.7663693908849095,
+            "ratio_ci": [
+              0.7168073384036859,
+              0.8132524529395802
+            ],
+            "fraction_lower": 0.8181818181818182
+          },
+          "geometry_vs_random": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.17429279979531342,
+            "ratio": 0.8400508949153285,
+            "ratio_ci": [
+              0.8079655194914245,
+              0.904786495761225
+            ],
+            "fraction_lower": 0.7272727272727273
+          },
+          "decoder_vs_encoder": {
+            "n": 99,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.11600174070188575,
+            "ratio": 0.8904736732469213,
+            "ratio_ci": [
+              0.7892630205036313,
+              1.0000438748991016
+            ],
+            "fraction_lower": 0.5959595959595959
+          },
+          "median_energy": {
+            "decoder": 16.619554590499376,
+            "encoder": 18.737908912417545,
+            "geometry": 14.383570667840377,
+            "random": 16.584904189558337
+          },
+          "median_gate_changes": {
+            "decoder": 0.375,
+            "encoder": 0.40625,
+            "geometry": 0.3125,
+            "random": 0.375
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.2237160477492657,
+            "encoder": 1.0,
+            "geometry": 1.0333471502964133,
+            "random": 1.0077144701280367
+          },
+          "tight": {
+            "encoder_energy_partial": -0.056081668275904384,
+            "geometry_gain_partial": -0.0457076141859866,
+            "encoder_energy_partial_plus_other": -0.03366827582064108,
+            "geometry_gain_partial_plus_other": -0.05133999283012356,
+            "encoder_input_norm_rho": 0.5958688930117502,
+            "geometry_norm_overhead_partial": 0.2648433967988231
+          },
+          "size": {
+            "encoder_energy_partial": -0.1882572999595088,
+            "geometry_gain_partial": 0.04201961999685342,
+            "encoder_energy_partial_plus_other": -0.18301470216515783,
+            "geometry_gain_partial_plus_other": 0.04808777965999628,
+            "encoder_input_norm_rho": 0.9464687693259121,
+            "geometry_norm_overhead_partial": 0.4081046327765725
+          }
+        }
+      },
+      "coverage": {
+        "n_by_status": {
+          "included": 99,
+          "insufficient_active_rows": 29
+        },
+        "included_active_rows_quantiles": [
+          8.0,
+          20.5,
+          32.0,
+          32.0,
+          32.0
+        ],
+        "included_rate_median": 0.005834999999999998
+      }
+    },
+    "L5": {
+      "n_included": 76,
+      "n_sampled": 128,
+      "doses": {
+        "0.05": {
+          "geometry_vs_encoder": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.009473098532901474,
+            "ratio": 0.9905716299145817,
+            "ratio_ci": [
+              0.8035752969685239,
+              0.9985901842673767
+            ],
+            "fraction_lower": 0.7631578947368421
+          },
+          "geometry_vs_random": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.0011057282251947251,
+            "ratio": 0.9988948828670046,
+            "ratio_ci": [
+              0.8655227189186039,
+              0.9995159545507022
+            ],
+            "fraction_lower": 0.7763157894736842
+          },
+          "decoder_vs_encoder": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.009048154582335858,
+            "ratio": 0.9909926567863913,
+            "ratio_ci": [
+              0.897379441021457,
+              0.9999219790759379
+            ],
+            "fraction_lower": 0.618421052631579
+          },
+          "median_energy": {
+            "decoder": 27.06637218107214,
+            "encoder": 38.00040969980387,
+            "geometry": 38.20758803627168,
+            "random": 32.76838866631789
+          },
+          "median_gate_changes": {
+            "decoder": 0.06666666666666667,
+            "encoder": 0.08893280632411067,
+            "geometry": 0.07037037037037036,
+            "random": 0.08193979933110368
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.2919697128322758,
+            "encoder": 1.0,
+            "geometry": 1.0219513431820415,
+            "random": 1.0076434959053249
+          },
+          "tight": {
+            "encoder_energy_partial": -0.0664424272569887,
+            "geometry_gain_partial": 0.0001106917861072559,
+            "encoder_energy_partial_plus_other": -0.08539206115561754,
+            "geometry_gain_partial_plus_other": 0.0016014752181350543,
+            "encoder_input_norm_rho": 0.5854545454545454,
+            "geometry_norm_overhead_partial": 0.468206245796802
+          },
+          "size": {
+            "encoder_energy_partial": 0.03334811909361229,
+            "geometry_gain_partial": -0.003635421103434175,
+            "encoder_energy_partial_plus_other": 0.06323645408926501,
+            "geometry_gain_partial_plus_other": -0.003970985154741904,
+            "encoder_input_norm_rho": 0.9457826384142173,
+            "geometry_norm_overhead_partial": 0.6634349448773823
+          }
+        },
+        "0.1": {
+          "geometry_vs_encoder": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.11210825049553269,
+            "ratio": 0.8939474820045469,
+            "ratio_ci": [
+              0.8065338818689367,
+              0.9942886166784222
+            ],
+            "fraction_lower": 0.7631578947368421
+          },
+          "geometry_vs_random": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.0029795118125947075,
+            "ratio": 0.9970249225275764,
+            "ratio_ci": [
+              0.8888378706329386,
+              0.9989555847747381
+            ],
+            "fraction_lower": 0.75
+          },
+          "decoder_vs_encoder": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.18329808670831382,
+            "ratio": 0.8325199556131755,
+            "ratio_ci": [
+              0.6738320671846176,
+              0.9979372811139067
+            ],
+            "fraction_lower": 0.631578947368421
+          },
+          "median_energy": {
+            "decoder": 14.583549637650755,
+            "encoder": 19.193026481373447,
+            "geometry": 16.083215322323383,
+            "random": 20.01951962951269
+          },
+          "median_gate_changes": {
+            "decoder": 0.125,
+            "encoder": 0.15625,
+            "geometry": 0.13333333333333333,
+            "random": 0.15625
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.2919697128322758,
+            "encoder": 1.0,
+            "geometry": 1.0219513431820415,
+            "random": 1.0076434959053249
+          },
+          "tight": {
+            "encoder_energy_partial": -0.21242812631061941,
+            "geometry_gain_partial": 0.11230518791256282,
+            "encoder_energy_partial_plus_other": -0.22768001947216282,
+            "geometry_gain_partial_plus_other": 0.12021671138245553,
+            "encoder_input_norm_rho": 0.5854545454545454,
+            "geometry_norm_overhead_partial": 0.468206245796802,
+            "encoder_energy_bootstrap": {
+              "rho": -0.21242812631061941,
+              "ci": [
+                -0.4588328648341405,
+                0.0595944331025696
+              ],
+              "n": 76
+            },
+            "geometry_gain_bootstrap": {
+              "rho": 0.11230518791256282,
+              "ci": [
+                -0.10656368483982182,
+                0.32446821912946894
+              ],
+              "n": 76
+            }
+          },
+          "size": {
+            "encoder_energy_partial": -0.0042231333918732825,
+            "geometry_gain_partial": 0.0026033018925800022,
+            "encoder_energy_partial_plus_other": 0.08394886669848486,
+            "geometry_gain_partial_plus_other": -0.04324193904490521,
+            "encoder_input_norm_rho": 0.9457826384142173,
+            "geometry_norm_overhead_partial": 0.6634349448773823,
+            "encoder_energy_bootstrap": {
+              "rho": -0.0042231333918732825,
+              "ci": [
+                -0.29576128648838584,
+                0.28238935463471077
+              ],
+              "n": 76
+            },
+            "geometry_gain_bootstrap": {
+              "rho": 0.0026033018925800022,
+              "ci": [
+                -0.21662967701550234,
+                0.22207776584827923
+              ],
+              "n": 76
+            }
+          },
+          "geometry_energy_half_rho": 0.18135338345864663
+        },
+        "0.2": {
+          "geometry_vs_encoder": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.27995291841570985,
+            "ratio": 0.7558193257893308,
+            "ratio_ci": [
+              0.7045323947000374,
+              0.8567191548113406
+            ],
+            "fraction_lower": 0.8421052631578947
+          },
+          "geometry_vs_random": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.16310938845944514,
+            "ratio": 0.8494982580261801,
+            "ratio_ci": [
+              0.7746442016270629,
+              0.9424919569256534
+            ],
+            "fraction_lower": 0.8026315789473685
+          },
+          "decoder_vs_encoder": {
+            "n": 76,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.1356325912591313,
+            "ratio": 0.873163381420671,
+            "ratio_ci": [
+              0.815418091507465,
+              0.9789351036112783
+            ],
+            "fraction_lower": 0.6052631578947368
+          },
+          "median_energy": {
+            "decoder": 9.384603221158855,
+            "encoder": 11.229627203263188,
+            "geometry": 8.135349537602316,
+            "random": 9.865530300916621
+          },
+          "median_gate_changes": {
+            "decoder": 0.28125,
+            "encoder": 0.3125,
+            "geometry": 0.25462962962962965,
+            "random": 0.28348214285714285
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.2919697128322758,
+            "encoder": 1.0,
+            "geometry": 1.0219513431820415,
+            "random": 1.0076434959053249
+          },
+          "tight": {
+            "encoder_energy_partial": -0.32542991216510336,
+            "geometry_gain_partial": 0.10603105503824742,
+            "encoder_energy_partial_plus_other": -0.2582229551962806,
+            "geometry_gain_partial_plus_other": 0.0038347320882251923,
+            "encoder_input_norm_rho": 0.5854545454545454,
+            "geometry_norm_overhead_partial": 0.468206245796802
+          },
+          "size": {
+            "encoder_energy_partial": -0.24852532965697635,
+            "geometry_gain_partial": 0.27183988323045954,
+            "encoder_energy_partial_plus_other": -0.1435368118728288,
+            "geometry_gain_partial_plus_other": 0.25175487445109507,
+            "encoder_input_norm_rho": 0.9457826384142173,
+            "geometry_norm_overhead_partial": 0.6634349448773823
+          }
+        }
+      },
+      "coverage": {
+        "n_by_status": {
+          "included": 76,
+          "insufficient_active_rows": 52
+        },
+        "included_active_rows_quantiles": [
+          8.0,
+          14.0,
+          27.0,
+          32.0,
+          32.0
+        ],
+        "included_rate_median": 0.003519602250254992
+      }
+    },
+    "L20": {
+      "n_included": 89,
+      "n_sampled": 128,
+      "doses": {
+        "0.05": {
+          "geometry_vs_encoder": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.7152781494787375,
+            "ratio": 0.48905606218737396,
+            "ratio_ci": [
+              0.3595462516147677,
+              0.5664595040584963
+            ],
+            "fraction_lower": 0.8651685393258427
+          },
+          "geometry_vs_random": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.30626449542350015,
+            "ratio": 0.736191874321061,
+            "ratio_ci": [
+              0.5656166269934958,
+              0.9922050759082341
+            ],
+            "fraction_lower": 0.8539325842696629
+          },
+          "decoder_vs_encoder": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.530616020261909,
+            "ratio": 0.588242488750034,
+            "ratio_ci": [
+              0.5071590644186764,
+              0.6987131385289607
+            ],
+            "fraction_lower": 0.797752808988764
+          },
+          "median_energy": {
+            "decoder": 37.573279484578656,
+            "encoder": 67.30341800696777,
+            "geometry": 34.33000343552123,
+            "random": 50.50407302249496
+          },
+          "median_gate_changes": {
+            "decoder": 0.0625,
+            "encoder": 0.125,
+            "geometry": 0.0625,
+            "random": 0.09375
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.295079221822928,
+            "encoder": 1.0,
+            "geometry": 1.0398193973378282,
+            "random": 1.011588579457905
+          },
+          "tight": {
+            "encoder_energy_partial": -0.11235080494487004,
+            "geometry_gain_partial": -0.03751125923682147,
+            "encoder_energy_partial_plus_other": -0.024525887493152574,
+            "geometry_gain_partial_plus_other": 0.024520479849091958,
+            "encoder_input_norm_rho": 0.439972761321076,
+            "geometry_norm_overhead_partial": 0.41945879024216354
+          },
+          "size": {
+            "encoder_energy_partial": -0.2028670698420723,
+            "geometry_gain_partial": -0.13224194237620251,
+            "encoder_energy_partial_plus_other": -0.1717010227840294,
+            "geometry_gain_partial_plus_other": -0.12920939415277438,
+            "encoder_input_norm_rho": 0.7519577800476678,
+            "geometry_norm_overhead_partial": 0.5377318709175694
+          }
+        },
+        "0.1": {
+          "geometry_vs_encoder": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.5363029913403996,
+            "ratio": 0.5849066650862187,
+            "ratio_ci": [
+              0.5010187468594884,
+              0.6189226415814221
+            ],
+            "fraction_lower": 0.9325842696629213
+          },
+          "geometry_vs_random": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.27901087717510403,
+            "ratio": 0.756531674242801,
+            "ratio_ci": [
+              0.6951773290578837,
+              0.8373695171630696
+            ],
+            "fraction_lower": 0.8089887640449438
+          },
+          "decoder_vs_encoder": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.4728714684750692,
+            "ratio": 0.6232101681833214,
+            "ratio_ci": [
+              0.5251215215448618,
+              0.7394493654217268
+            ],
+            "fraction_lower": 0.8651685393258427
+          },
+          "median_energy": {
+            "decoder": 21.713188597984583,
+            "encoder": 34.318068215269925,
+            "geometry": 22.00786143092981,
+            "random": 27.537337057229777
+          },
+          "median_gate_changes": {
+            "decoder": 0.15625,
+            "encoder": 0.25,
+            "geometry": 0.15625,
+            "random": 0.1875
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.295079221822928,
+            "encoder": 1.0,
+            "geometry": 1.0398193973378282,
+            "random": 1.011588579457905
+          },
+          "tight": {
+            "encoder_energy_partial": -0.1382501360999067,
+            "geometry_gain_partial": 0.0996611977348876,
+            "encoder_energy_partial_plus_other": -0.02362838536006441,
+            "geometry_gain_partial_plus_other": 0.043720750828574385,
+            "encoder_input_norm_rho": 0.439972761321076,
+            "geometry_norm_overhead_partial": 0.41945879024216354,
+            "encoder_energy_bootstrap": {
+              "rho": -0.1382501360999067,
+              "ci": [
+                -0.40064475872942074,
+                0.12462146301131691
+              ],
+              "n": 89
+            },
+            "geometry_gain_bootstrap": {
+              "rho": 0.0996611977348876,
+              "ci": [
+                -0.14430381049379443,
+                0.3205159253880553
+              ],
+              "n": 89
+            }
+          },
+          "size": {
+            "encoder_energy_partial": -0.26311621121835205,
+            "geometry_gain_partial": 0.13602563233601486,
+            "encoder_energy_partial_plus_other": -0.2272077739175757,
+            "geometry_gain_partial_plus_other": 0.10272076544586553,
+            "encoder_input_norm_rho": 0.7519577800476678,
+            "geometry_norm_overhead_partial": 0.5377318709175694,
+            "encoder_energy_bootstrap": {
+              "rho": -0.26311621121835205,
+              "ci": [
+                -0.4688420247204501,
+                -0.06147285538669913
+              ],
+              "n": 89
+            },
+            "geometry_gain_bootstrap": {
+              "rho": 0.13602563233601486,
+              "ci": [
+                -0.0840545374482364,
+                0.33401286572492145
+              ],
+              "n": 89
+            }
+          },
+          "geometry_energy_half_rho": 0.03289070480081717
+        },
+        "0.2": {
+          "geometry_vs_encoder": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.5152710384687081,
+            "ratio": 0.5973386709167873,
+            "ratio_ci": [
+              0.5548933193804952,
+              0.6290768430551853
+            ],
+            "fraction_lower": 0.9887640449438202
+          },
+          "geometry_vs_random": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.23265031696267394,
+            "ratio": 0.7924306246291455,
+            "ratio_ci": [
+              0.7241019466351815,
+              0.8530504663036883
+            ],
+            "fraction_lower": 0.8314606741573034
+          },
+          "decoder_vs_encoder": {
+            "n": 89,
+            "excluded_nonpositive": 0,
+            "median_log_ratio": -0.38258813688934107,
+            "ratio": 0.6820937707038954,
+            "ratio_ci": [
+              0.6085678215188278,
+              0.7256408465220926
+            ],
+            "fraction_lower": 0.9213483146067416
+          },
+          "median_energy": {
+            "decoder": 10.963302922895343,
+            "encoder": 19.421009684663325,
+            "geometry": 11.151185270743182,
+            "random": 13.963652580847668
+          },
+          "median_gate_changes": {
+            "decoder": 0.28125,
+            "encoder": 0.5,
+            "geometry": 0.28125,
+            "random": 0.375
+          },
+          "median_norm_ratio_to_encoder": {
+            "decoder": 1.295079221822928,
+            "encoder": 1.0,
+            "geometry": 1.0398193973378282,
+            "random": 1.011588579457905
+          },
+          "tight": {
+            "encoder_energy_partial": -0.30534178849723803,
+            "geometry_gain_partial": 0.08576603251525597,
+            "encoder_energy_partial_plus_other": -0.14517329830863024,
+            "geometry_gain_partial_plus_other": 0.05135878787836851,
+            "encoder_input_norm_rho": 0.439972761321076,
+            "geometry_norm_overhead_partial": 0.41945879024216354
+          },
+          "size": {
+            "encoder_energy_partial": -0.4184616886328007,
+            "geometry_gain_partial": 0.08936343497067961,
+            "encoder_energy_partial_plus_other": -0.3308585915758152,
+            "geometry_gain_partial_plus_other": 0.05719030287707365,
+            "encoder_input_norm_rho": 0.7519577800476678,
+            "geometry_norm_overhead_partial": 0.5377318709175694
+          }
+        }
+      },
+      "coverage": {
+        "n_by_status": {
+          "included": 89,
+          "insufficient_active_rows": 39
+        },
+        "included_active_rows_quantiles": [
+          8.0,
+          16.0,
+          32.0,
+          32.0,
+          32.0
+        ],
+        "included_rate_median": 0.005520000000000002
+      }
+    }
+  },
+  "status": "complete",
+  "elapsed_seconds": 29.157325983047485
+}

@@ -1,0 +1,338 @@
+[
+ [
+  "§1 R-ST",
+  "Excluding structural features changes no early/mid verdict; late rating-free fingerprint halves",
+  "No early/mid sign change; late Gemma 3 keeps 22–49% (median 40%)",
+  "PASS",
+  "Structural exclusion became the headline analysis; late effect reported as roughly half structural"
+ ],
+ [
+  "§2 R1b",
+  "Matched-L0 JumpReLU keeps the negative sign (|ρ| ≥ 0.10)",
+  "L0 ≈ 80: −0.311 / −0.308 (CIs exclude 0), two seeds; negative at L0 17–360",
+  "PASS",
+  "Recipe stated as \"JumpReLU, ≥ 2M tokens\" (architecture, not sparsity)"
+ ],
+ [
+  "§3 M4b",
+  "Binary > graded in ≥ 10 of 12 runs (TopK and JumpReLU); crowding adds",
+  "9/12 (JumpReLU 0/3 at equal density); crowding adds under both (TopK +2.3→+4.2, JumpReLU −8.7→+1.5)",
+  "MIXED",
+  "Mechanism stated as architecture-dependent coefficient term + crowding term"
+ ],
+ [
+  "§3 R2",
+  "Carrier follows the Matryoshka dictionary, not the model",
+  "Next month",
+  "PENDING",
+  "—"
+ ],
+ [
+  "§4 O1c",
+  "Referent shift: depth ρ > 0.5; Gemma 3 ≥ 4B 4/4; Pythia/GPT-2 gap > 0.3",
+  "1 of 3: depth ρ +0.29 [−0.26, +0.64]; Gemma 3 4/4; gaps +0.16/+0.10",
+  "FAIL",
+  "Referent shift scoped to Gemma 3 mid/late depth"
+ ],
+ [
+  "§4 O1 (f)",
+  "Rarity decoupling tracks orientation (f1, f2)",
+  "f1 late 0/3, all 37%; f2 ρ +0.17 [−0.23, +0.60]",
+  "FAIL",
+  "Link 3 dropped; rarity decoupling reported as an independent fact"
+ ],
+ [
+  "§4 CH1 Gemma 2B",
+  "Concentration rises L5 < L12 < L20; conc ~ o > 0.3",
+  "Rises L5→L12, falls at L20 (−0.02 [−0.03, −0.01]); conc ~ o +0.45 to +0.58",
+  "FAIL",
+  "Chain stated as tested and not supported causally"
+ ],
+ [
+  "§4 CH2 Gemma 2B",
+  "size ~ concentration | rate > 0 at all layers; > size ~ ε²_cur at L20",
+  "−0.48 / −0.58 / −0.22 (opposite sign); survives KL control",
+  "FAIL",
+  "Interpretation: size = input-side determinacy, not output precision (post hoc)"
+ ],
+ [
+  "§4 CH1 Llama",
+  "Same pattern as Gemma, L16 crossover (conc ~ o > 0.3 at L16 and L24)",
+  "L16: conc ~ o +0.54 (holds); size ~ conc −0.41 (opposite to \"same pattern\"); L8/L24 not run",
+  "FAIL",
+  "Partial: L16 only"
+ ],
+ [
+  "§4 CH4b redo",
+  "Big late non-structural features promote coherent category-level sets",
+  "6% coherent vs 50% for small features; 47% of top decile structural",
+  "FAIL",
+  "Link 4 dropped"
+ ],
+ [
+  "§4 G4d′",
+  "Pythia 70m→2.8B: next|cur rises with size; size~rate → 0; fingerprint at every size",
+  "Not run (Kaggle quota reset)",
+  "PENDING",
+  "—"
+ ],
+ [
+  "§5 Llama L16 mismatch",
+  "Fails like 9B (big into − away > 0.3)",
+  "Big +0.318 [0.208, 0.395]; small −0.003; dial also fails (1.22×)",
+  "PASS",
+  "Llama reads neighbourhoods; finding 2 scoped to Gemma ≤ 2B"
+ ],
+ [
+  "§5 Llama L8/L24 dial",
+  "L8 passes, L24 fails",
+  "L8 ×2 0.98 [0.85, 1.13] p 0.57; L24 ×2 1.05 [0.87, 1.19] p 0.35: both not-a-unit nulls",
+  "FAIL",
+  "In Llama only L16 reads neighbourhoods as a unit; §5.2 rescoped"
+ ],
+ [
+  "§6 Full-set reruns",
+  "P1 collapse holds (< 0.25); P2 fails; P3 (ii) holds, (iii) fails",
+  "P1 0.083 (27 cells); P2 fails; P3 (ii) ρ +0.74; (iii) 40%",
+  "PASS",
+  "Physics results kept as discussion only"
+ ],
+ [
+  "§7 U1-x",
+  "AUROC ≥ 0.75 non-late; < 0.7 late raw, recovering after exclusion",
+  "0.71–0.87 in 22/24 cells; no late drop; exclusion does not help",
+  "FAIL",
+  "Pessimistic miss: the tool generalizes; abstract gives the 0.71–0.87 range"
+ ],
+ [
+  "CH1-repro",
+  "Duplicate L12: concentration and KL Spearman > 0.95",
+  "0.963 / 0.972; next_share 0.52",
+  "PASS",
+  "next_share reported only as group medians"
+ ],
+ [
+  "AN1 (PREREG)",
+  "Covariance ellipsoid: size, density, tightness ~ v_dec universal AND v_dec mediates ≥ 50% of density → size in ≥ 80% of cells",
+  "Axis relations universal (27/27, 26/27, 26/27); mediation in 2/27 cells (median 0.24); depth part +0.78 PASS",
+  "FAIL",
+  "\"Loud because on a loud axis\" rejected; crowding → size mostly not via axis variance"
+ ],
+ [
+  "G4a′ (PREREG)",
+  "Decoder-spread penalty lowers density ≥ 30% at μ ≤ 3; if so, fingerprint |ρ| drops ≥ 30% in both seeds = causal",
+  "Max density drop 2.7% across μ 0.1–3 (penalty ~0.1% of loss); fingerprint unchanged",
+  "INFEASIBLE",
+  "Not scored; post hoc μ=100 (2 seeds): density −34%, |ρ| −13/−15%, still negative → crowding partial"
+ ],
+ [
+  "M4a-Llama-L8/L24 (PREREG)",
+  "Determinism mediates token entropy → size (prop ≥ 0.5, CI excl. 0) at L8 and L24, with and without rate",
+  "L8 0.90 / 0.88; L24 1.15 / 0.97 (L16 1.52); all mediator",
+  "PASS",
+  "Determinism carrier holds across Llama depth; not depth-fading"
+ ],
+ [
+  "CH2-Llama (PREREG)",
+  "size ~ concentration | rate < 0 and conc ~ o > 0.3 at Llama L16, raw and R-ST",
+  "−0.41 / −0.46 (CIs excl. 0); conc ~ o +0.54 / +0.58",
+  "PASS",
+  "CH2 reversal reported as cross-family"
+ ],
+ [
+  "CH2-Llama-L24 (PREREG)",
+  "CH2 criterion passes at Llama L24 with |size ~ conc| ≥ L16's 0.41, raw and R-ST",
+  "−0.33 / −0.35 (CIs excl. 0); conc ~ o +0.53 / +0.55",
+  "FAIL",
+  "Reversal holds at L24 (criterion passes) but weaker than L16; magnitude prediction fails"
+ ],
+ [
+  "SPLIT-ε² (PREREG)",
+  "Held-out ε²: determinism still mediates, proportion falls below 1",
+  "Mediator at Gemma 2B L12 and Llama L16, both directions; proportion 1.10 / 1.56 (not < 1)",
+  "FAIL",
+  "> 1 proportions are suppression, not same-sample noise; definitional-overlap caveat kept"
+ ],
+ [
+  "NL1 (PREREG)",
+  "Published FNL (2608.10537) ~ size and ~ log‖e‖ ≤ −0.3 in every Gemma 2B cell",
+  "R-ST: FNL~size −0.16 / −0.40 / −0.01, FNL~log‖e‖ +0.08 / −0.32 / −0.15 (L5/L12/L20); |FNL~size| > |tokH~size| at L12",
+  "FAIL",
+  "Agrees only at L12; FNL anti-correlates with token entropy in every cell"
+ ],
+ [
+  "NULL-GEO JumpReLU (PREREG)",
+  "AUD1 geometry relations < 50% of real on Gaussian and shuffled nulls",
+  "Hold: size~density 29% / opposite, size~tightness 11% / opposite. Fail: tightness~density 56% / 65%, size~mean-on 62% (Gaussian) / 8%",
+  "MIXED",
+  "Size–geometry link needs real structure; tightness~density and size~mean-on partly method. TopK arm pending"
+ ],
+ [
+  "VIS-SAE (PREREG)",
+  "Vision SAE (CLIP ViT-B/32 L7 patch TopK): log‖e‖~density > +0.3, tight~density > +0.5, size~density > +0.3, size~tight > +0.2",
+  "log‖e‖~density −0.59 (flip), tight~density +0.75, size~density +0.02, size~tight +0.04 (EV 0.779)",
+  "FAIL",
+  "Decoder geometry and axis relations carry over to vision; size–crowding link does not (≈0). Not a per-token-norm artifact (post hoc)"
+ ],
+ [
+  "VIS-SAE-2 (PREREG)",
+  "Same 4 predictions on DINOv2 BatchTopK 330M (D1), SAE-V DINOv2 ReLU 100M (D2), CLIP CLS-only TopK (C)",
+  "D1: log‖e‖~density +0.63, tight~density +0.80, size~density +0.42, size~tight +0.35 (EV 0.74); D2, C failed EV gate (unscored)",
+  "PASS (D1)",
+  "Geometry is not language-specific; VIS-SAE FAIL was SAE-specific (64M tokens / Prisma recipe). D1 hook not exactly the training one (L0 223 vs 69)"
+ ],
+ [
+  "BIM1 (PREREG)",
+  "Top-size-decile POINT (cos to top token's unembedding > 0.2) vs NONPOINT: NONPOINT ≥2× ST1 and POINT higher ε²_cur (+ c–g)",
+  "L12: ST1 ratio 9.6×, ε²_cur Δ +0.047, word class 94% vs 50%; tokH and density reversed, ablation n.s.; L5 same; L20 / Llama no POINT group",
+  "PASS (L12, L5)",
+  "Big features = concrete word detectors pointing along their token's embedding vs structural/next-token features; pointing absent at L20 and in Llama L16"
+ ],
+ [
+  "CORP1 (PREREG)",
+  "Size stable across corpora (ρ ≥ 0.8 chat, ≥ 0.6 de/code) and geometry/fingerprint signs kept, Gemma 2B L5/L12/L20",
+  "size ρ 0.83–0.99 raw, 0.79–0.98 R-ST; no sign flipped or lost",
+  "PASS",
+  "Size is a property of the dictionary + model, not of our pool"
+ ],
+ [
+  "GEO-DEC (PREREG)",
+  "Weights-only geometry reads token entropy and ε²_cur (≥ size), not rate or nonlocality; reads concentration and late-Gemma ST1 flag",
+  "tokH 27/27 ≥ size; ε²_cur ≥ size 15/27; rate readable 27/27 (0.67); FNL 3/3; conc 3/5; ST1 late 7/7",
+  "MIXED",
+  "Geometry alone reads rarity, lexical breadth, nonlocality, structure, concreteness; size keeps an edge only for determinism"
+ ],
+ [
+  "DICT1 (PREREG)",
+  "Matched features across Gemma Scope 16k/65k: size ρ ≥ 0.7, density/tightness ≥ 0.5, size~density|rate within 0.15",
+  "size +0.95, density +0.90, tightness +0.70; size~density +0.78 vs +0.75; L0 variants size 0.90–0.96; Llama 8x/32x size 0.78",
+  "PASS",
+  "Size and geometry are properties of the feature, not of one dictionary run"
+ ],
+ [
+  "GEO-DEC-X (PREREG)",
+  "Which weights-only input carries each GEO-DEC-readable property: rate = log‖e‖+density ≥ 60%; FNL = max NN/density; token entropy = log‖e‖; ST1 flag = cos(enc,dec)",
+  "rate 0.30+0.27 = 0.57; FNL log‖e‖ 0.63; token entropy cos(enc,dec) 0.42 (all families); ST1 log‖e‖ 0.34 vs cos(enc,dec) 0.25",
+  "FAIL",
+  "log‖e‖ is the main carrier and cos(enc,dec) the second; tightness and max NN cos carry almost nothing"
+ ],
+ [
+  "BIM1-X (PREREG)",
+  "POINT mode (≥20% of the top size decile with cos(decoder, own token unembedding) > 0.2) only in early/mid tied layers, none late or untied; ST1 enrichment ≥ 3× where present",
+  "POINT in g2b L5/L12 (68%/48%) and g9 L9/L20 (50%/34%) only; 0% in all late, Llama, Qwen and all 15 Gemma 3 cells; ST1 enrichment 3.7–9.6×",
+  "PASS",
+  "Big features that point at their own token are a Gemma 2 early/mid phenomenon (absent in Gemma 3 despite tied embeddings), and they are not structural"
+ ],
+ [
+  "MECH-A (PREREG)",
+  "Threshold economics (21 Gemma JumpReLU cells, partial | rate): size~logθ ≥ +0.5 and log‖e‖~logθ ≥ +0.5 everywhere; θ/‖e‖~density ≥ +0.2; log θ cuts size~density by ≥ 40%",
+  "size~θ median −0.18, log‖e‖~θ −0.29, θ/‖e‖~density −0.50 (opposite sign in 21/21), size~density cut 0.8%",
+  "FAIL",
+  "Per-feature thresholds do not set size or the size–crowding link; crowded features are, if anything, less strict"
+ ],
+ [
+  "MECH-C1 (PREREG)",
+  "Input norm: size ~ mean firing-input norm ≥ +0.3; size~density keeps ≥ 70% after partialling norm (mechanism if cut ≥ 50%)",
+  "size~norm_mean median −0.16 (negative in 24/27); cut −0.1% (with norm_std 2.9%)",
+  "FAIL",
+  "Input norm is not the cause of size~crowding; big features fire on slightly lower-norm and more uniform-norm tokens"
+ ],
+ [
+  "MECH-C2 (PREREG)",
+  "Massive dimensions: decoder share on top-5 variance coordinates ~ size ≥ +0.2 late, ≈ 0 early; partialling it cuts size~density < 20% everywhere (mechanism if cut ≥ 50%)",
+  "size~share late +0.42, early |0.55|; cut ≥ 20% in 18/29; median cut 37% (Gemma 3 56%, Gemma 2 18%, Llama 3%, Qwen 12%)",
+  "FAIL",
+  "Massive-dimension loading explains about half of size~crowding in Gemma 3 and almost none elsewhere: family-specific contributor, not the general cause"
+ ],
+ [
+  "MECH-C3 (PREREG)",
+  "Encoder bias: size ~ −b_enc/‖e‖ ≥ +0.3; partialling it cuts size~density < 20% (mechanism if ≥ 50%)",
+  "size~β median +0.10 (−0.60 to +0.76; sign varies by family); cut 0.7% (Qwen3 23%)",
+  "FAIL",
+  "Encoder bias is not the cause; only in TopK Qwen3 does it carry a fifth of size~crowding"
+ ],
+ [
+  "MECH-C4 (PREREG)",
+  "Template alignment: size ~ cos(e, μ_on) ≥ +0.3; density ~ NN cos(μ_on) ≥ +0.4; partialling cos(e, μ_on) cuts size~density ≥ 30% (FAIL if < 15%)",
+  "size~cos(e,μ_on) median +0.28 (Gemma 2B L5/L12 ≈ +0.5, L20 and Llama ≈ 0); density~NN template cos −0.06; cut 1.7%",
+  "FAIL",
+  "Encoders of big early/mid Gemma 2 features point at their firing templates, but this is unrelated to crowding"
+ ],
+ [
+  "MECH-C2b (PREREG, post hoc)",
+  "Gemma 3 massive axes: cut saturates by k=20; top-20 projected out → size~density < +0.3 in a majority of Gemma 3 cells; non-Gemma-3 |Δ| < 0.1",
+  "Gemma 3 cut peaks at k=20 (64%); projected size~density +0.61 → +0.35, < 0.3 in 7/15; non-Gemma-3 max |Δ| 0.04; whitening lowers all families",
+  "MIXED",
+  "In Gemma 3 about half of size~crowding is shared loading on ~20 massive axes (most in 270M/1B); irrelevant in other families"
+ ],
+ [
+  "MECH-D (PREREG)",
+  "Token-embedding imprint: density ~ E_nn ≥ +0.3 in a majority; size ~ E_nn ≥ +0.2; partialling E_nn + share_tok cuts size~density ≥ 30% in a majority (FAIL < 15%)",
+  "density~E_nn ≥ 0.3 in 4/29; size~E_nn median +0.16; cut median 0.2% (max 14%, pythia)",
+  "FAIL",
+  "Top-token embedding geometry leaves a weak early imprint but does not cause size~crowding"
+ ],
+ [
+  "MECH-E (PREREG)",
+  "Energy allocation: size ~ log E ≥ +0.5 everywhere; density ~ log E ≥ +0.3; partialling log E cuts size~density ≥ 40% in a majority (FAIL < 20%); null cuts < 15%",
+  "size~logE ≥ 0.5 in 6/27 (median +0.37); density~logE +0.27; cut median 2.9% (max 23%); Gaussian null cut 25%",
+  "FAIL",
+  "Energy (mean-on) is not the cause; it carries ≤ a fifth of size~crowding outside Gemma 3, and as much on Gaussian data"
+ ],
+ [
+  "MECH-W (PREREG)",
+  "size = log‖e‖ + spread: encoder half carries ≥ 60% of size~density in a majority; share rises after whitening; Gaussian null < 30% (FAIL if spread ≥ 60% in a majority)",
+  "share_enc median 0.51 (≥ 0.6 in 10/29; spread ≥ 0.6 in 4/29); whitened 0.57 (rise 19/29); Gaussian null −0.42; own real 0.24",
+  "MIXED",
+  "size~crowding is carried about equally by encoder gain and input spread; Gemma 2 and own dictionaries lean spread, Llama and the small models lean encoder"
+ ],
+ [
+  "MECH-S (PREREG)",
+  "Feature splitting (Gemma 16k→65k and Llama 8x→32x, partial | rate): children ~ parent density ≥ +0.4, ~ parent size ≥ +0.3; children's size ≈ parent's (≥ +0.7) and denser; children count cuts size~density by ≥ 30%",
+  "(1) +0.33 / +0.44; (2) +0.23 / +0.40; (3a) +0.94 / +0.76; (3b) +0.36 / +0.45; cut 1.7% / 10.6%",
+  "FAIL",
+  "Children inherit size, but splitting explains almost none of size~crowding"
+ ],
+ [
+  "MECH-B (PREREG)",
+  "Interference margin (29 cells, partial | rate): size ~ rate-weighted neighbour load ≥ +0.4 and, given density, > +0.15 in a majority; co-firing load beats rate-weighted by ≥ 0.1; nulls ≤ +0.05",
+  "(1) 9/29, median +0.28; (2) 6/29, median −0.06 (≤ +0.05 in 20/29); co-firing +0.12 better; Gaussian null +0.06 vs real −0.23",
+  "FAIL",
+  "Interference load adds nothing beyond crowding; positive only in Gemma 3, where massive-axis loading already explains it"
+ ],
+ [
+  "§4 MECH-1",
+  "Verdict rule (PREREG): PASS if size leads density (P2: lead index > 0) and early size → final density beats the reverse (P3). Secondary, read separately: cumulative gradient ~ final density ≥ +0.4 (P4); step-0 size → final size ≥ 0.3 (P5/P6)",
+  "P2 lead +0.067 / +0.069, P3 cross +0.062 / +0.064 (two seeds, CIs exclude 0). Secondary FAILED: P4 gradient flow 0.30–0.38, reversed vs early density; P5/P6 step-0 −0.04. share_enc 0.24 at L0 80, 0.58 at L0 30, 0.71 with Gemma Scope conventions at L0 38, 0.64 with them at L0 65 (arm 3)",
+  "PASS (P2∧P3; P4–P6 failed)",
+  "Size is upstream of crowding, but weakly (lead mostly at lag 0); gradient-flow account dropped; Gemma Scope's training conventions (warm-up, θ pre-pass) move size~density into the encoder half beyond sparsity"
+ ],
+ [
+  "MECH-3 (PREREG)",
+  "Dictionary surgery (Gemma 2B L12, 300 steps): spreading crowded decoders lowers their encoder gain (DiD Δlog‖e‖ ≤ −0.1, CI < 0); quieting encoders leaves density unchanged (|Δ| < 0.02)",
+  "A: DiD Δlog‖e‖ −0.0087 (CI −0.0090, −0.0085; sham +0.0004); B: Δdensity −0.0001 (CI ±0.0007)",
+  "UNRESOLVED",
+  "Quieting gains does not move density (B null, the only clean result); arm A uninformative under the A′ direction-matched control (generic re-fit) [MECH-3X]"
+ ],
+ [
+  "NULL-GEO TopK arm (PREREG)",
+  "TopK recipe on Gaussian / shuffled nulls: size–geometry relations < 50% of real",
+  "size~density 76% / 91%, size~tight 65% / 85%, tight~density 78% / 84%, size~meanon 69% / 76%",
+  "FAIL",
+  "Under TopK the whole geometric signature is produced by training on structureless data"
+ ],
+ [
+  "NULL-GEO matched-L0 (PREREG amendment)",
+  "At null L0 ≈ 80, every JumpReLU share moves < 15 pp vs λ = 1",
+  "size~density 38% / 4% (+9 / +15 pp); size~meanon Gaussian 62% → 41% (−21 pp); tight~density 61% / 77%",
+  "FAIL",
+  "Size–crowding still needs real structure under JumpReLU; size~mean-on drops below 50% at matched sparsity; tightness~density stays method"
+ ],
+ [
+  "CH3-INIT (PREREG)",
+  "Pythia-160m step0 (random init), same JumpReLU recipe: fingerprint size~tokH|rate within ±0.05 (below −0.10 = recipe property)",
+  "+0.123 [+0.106, +0.141] (L0 29.9); trained checkpoints −0.29 to −0.42",
+  "INDETERMINATE",
+  "Opposite sign at random init: the negative fingerprint arises with training (by step 1k), not from the recipe"
+ ]
+]

@@ -1,0 +1,59 @@
+{
+  "aud_excluded": {
+    "source": "tests_confirm/out/AUD1_rstboth.json",
+    "sha256": "58739b83c64f0a575e182acdf5e6d73db08152f11f7afc014fa48d05e820bbb0"
+  },
+  "aud_raw": {
+    "source": "tests_confirm/out/AUD1.json",
+    "sha256": "f4bef43a9ec14d067ab8d7e29a65588aed12c4f0337b7a4168d846dfd5f91f7d"
+  },
+  "u1_base": {
+    "source": "tests_confirm/out/U1_base.json",
+    "sha256": "c3396b2ba752c811670ad566ac2d221745b57e60697283572e298153764d15cc"
+  },
+  "u1_explain": {
+    "source": "U1/U1_a.json",
+    "sha256": "08540765178c1845aa983ab698cd62e75b9b45dd9d1be7c1b9a0ca3c545f21f5"
+  },
+  "ch3_init": {
+    "source": "tests_confirm/out/CH3_INIT.json",
+    "sha256": "89e11349a3d8eec3be0d38d8ca736ce33a46052e57f11073ff11b985552bb5ac"
+  },
+  "ledger": {
+    "source": "tests_confirm/pred_rows.json",
+    "sha256": "03a1c9cd4338507579da1d86c50b01937ad3593d8f196146a9311588df1f6c39"
+  },
+  "transfer": {
+    "source": "NEXT3_20261104/transfer.json",
+    "sha256": "17b1300338f3467d9c28b8d7576cd0fef9606798f191488f085a8ca92e9171ef"
+  },
+  "taxonomy": {
+    "source": "NEXT3_20261104/taxonomy.json",
+    "sha256": "266f7ef8e9c998369ec3d0f33ac13019551256eaa843343306fec80ab67ddef0"
+  },
+  "followup_validation": {
+    "source": "NEXT3_20261104/validation.json",
+    "sha256": "5594f3435651b99aebcabe9d1470bfa53f98c4c685e5b72d50cfbf6be1e49f08"
+  },
+  "rated": {
+    "source": "tests_confirm/out/A_results.json",
+    "sha256": "ea9474c4a80efc506bcbb2953a34142cdabb0f4989f8bb9c7aedf4160a2368ca"
+  },
+  "matched_control": {
+    "source": "PILOT_MATCHED_20261106/summary.json",
+    "sha256": "78e0a66a1396255434de2e396f32890cac3d595e0f0d581f2ff63544a3ca5cbe"
+  },
+  "matched_validation": {
+    "source": "PILOT_MATCHED_20261106/validation.json",
+    "sha256": "c3fe91a2f7d6d31741c0bbc04070a309d63bc110ed0c4804a644e274271d7791"
+  },
+  "equal_norm_pilot": {
+    "source": "PILOT_INTERFERENCE_20261106/summary.json",
+    "sha256": "68580bd531fb90aa443778db426ec78315bd028c7d5f9e45bb5909331cbc7a4b"
+  },
+  "null_table": {
+    "source": "CONFIRM_results.md, NULL-GEO TopK and matched-L0 section",
+    "sha256": "0486c9abeb2956bc4e01a7debdddcad2bc49adc8db34b3a3c032cbb68c837f73",
+    "note": "Table transcribed from the checked completed-results section; not estimated anew"
+  }
+}

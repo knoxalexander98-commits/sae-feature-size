@@ -1,0 +1,16 @@
+{
+  "main_cells": 27,
+  "jumprelu_cells": 21,
+  "jumprelu_entropy_median": -0.28769153863634944,
+  "size_norm_median_paired_auroc_difference": 0.031392490565305575,
+  "ledger_counts": {
+    "PASS": 13,
+    "MIXED": 5,
+    "PENDING": 2,
+    "FAIL": 25,
+    "INFEASIBLE": 1,
+    "UNRESOLVED": 1,
+    "INDETERMINATE": 1
+  },
+  "status": "Core aggregate claims checked; concentration inferences withheld after measurement audit; no original extraction rerun"
+}

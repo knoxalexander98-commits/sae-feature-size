@@ -1,0 +1,73 @@
+{
+  "issue": "Concentration formula returns 1 when the ablation produces zero change in all log probabilities.",
+  "formula_zero_vector_result": 1.0,
+  "status": "Post hoc measurement audit; output-concentration inferences withheld",
+  "cells": {
+    "g2b_L5": {
+      "source": "CH1/abl_gemma2b_L5.npz",
+      "sha256": "44a431cbb6560cca1a5479006c6d975d814ba9290ccba738b5bb97b0d4dab899",
+      "n": 1499,
+      "median_fraction_still_firing": 0.9027027027027027,
+      "rho_concentration_vs_fraction_not_firing": 0.9998098150748347,
+      "n_never_firing": 9,
+      "concentration_never_firing_values": [
+        1.0
+      ],
+      "conditional_sensitivity_median": 0.02199536129637873,
+      "conditional_sensitivity_outside_0_1": 0
+    },
+    "g2b_L12": {
+      "source": "CH1/abl_gemma2b_L12.npz",
+      "sha256": "cdf7929c0be28f42ae30569863c88d6b3cf872db9dd94d3a77fa32d057cfe530",
+      "n": 1488,
+      "median_fraction_still_firing": 0.7664855072463768,
+      "rho_concentration_vs_fraction_not_firing": 0.9999725161788927,
+      "n_never_firing": 13,
+      "concentration_never_firing_values": [
+        1.0
+      ],
+      "conditional_sensitivity_median": 0.02212369441986084,
+      "conditional_sensitivity_outside_0_1": 0
+    },
+    "g2b_L20": {
+      "source": "CH1/abl_gemma2b_L20.npz",
+      "sha256": "650a18f1327a3add92210e18c5041c5cac70586cb911fd7ddaddad7d93654524",
+      "n": 1500,
+      "median_fraction_still_firing": 0.7898981324278438,
+      "rho_concentration_vs_fraction_not_firing": 0.99991328754738,
+      "n_never_firing": 8,
+      "concentration_never_firing_values": [
+        1.0
+      ],
+      "conditional_sensitivity_median": 0.022737444291850054,
+      "conditional_sensitivity_outside_0_1": 0
+    },
+    "l8_L16": {
+      "source": "L1_llama8b/abl_llama8b_L16.npz",
+      "sha256": "3f78bbce0c0203bedc72bf921367e12f3d7bafd6aafd643ecaf0e654ceaa4178",
+      "n": 1499,
+      "median_fraction_still_firing": 0.8020833333333334,
+      "rho_concentration_vs_fraction_not_firing": 0.9998736383897134,
+      "n_never_firing": 22,
+      "concentration_never_firing_values": [
+        1.0
+      ],
+      "conditional_sensitivity_median": 0.023902956109780497,
+      "conditional_sensitivity_outside_0_1": 0
+    },
+    "l8_L24": {
+      "source": "L1_llama8b/abl_llama8b_L24.npz",
+      "sha256": "4b72183c670d6d33d80bc226915c04b32479a57b4cc9a7c69baa9c9470f24798",
+      "n": 1496,
+      "median_fraction_still_firing": 0.8120091623036649,
+      "rho_concentration_vs_fraction_not_firing": 0.9996690267199201,
+      "n_never_firing": 24,
+      "concentration_never_firing_values": [
+        1.0
+      ],
+      "conditional_sensitivity_median": 0.023977871067596173,
+      "conditional_sensitivity_outside_0_1": 0
+    }
+  },
+  "sensitivity_warning": "Algebraic adjustment assumes all non-firing windows have exactly zero effect; not a validated event-level repair."
+}

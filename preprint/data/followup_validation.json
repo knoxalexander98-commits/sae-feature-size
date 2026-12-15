@@ -1,0 +1,16 @@
+{
+  "source_files_sha256_verified": 240,
+  "prediction_sets_verified": 280,
+  "checks": [
+    "exact feature ids and targets",
+    "structural and finite-input masks",
+    "held-out lineage disjoint from training",
+    "independent metric recomputation",
+    "independent common-sample partial recomputation"
+  ],
+  "limitations": [
+    "Feature bootstrap assumes exchangeable features",
+    "These checks do not validate original activation extraction or dictionary training",
+    "Concentration outcomes withdrawn: zero-effect windows scored as maximally concentrated; see preprint/CONCENTRATION_AUDIT.md"
+  ]
+}
